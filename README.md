@@ -48,6 +48,8 @@ Contributions welcome — see [Contributing](#contributing).
 
 ### Developer Tools
 - [Claude Memory Manager](https://github.com/NyxToolsDev/claude-memory-manager) — Cross-session memory with semantic search
+- [toprank](https://github.com/nowork-studio/toprank) — Open-source Claude Code plugin providing 9 SEO and Google Ads skills (Google Search Console, PageSpeed, keyword bids, meta tags, schema markup, CMS pushes)
+
 
 ### Build Your Own
 - [MCP Server Template](https://github.com/NyxToolsDev/mcp-server-template) — Boilerplate for building Python MCP servers in 30 minutes
