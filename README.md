@@ -46,6 +46,9 @@ Contributions welcome — see [Contributing](#contributing).
 ### Healthcare
 - [DICOM/HL7 MCP Server](https://github.com/NyxToolsDev/dicom-hl7-mcp-server) — Healthcare interoperability (DICOM queries, HL7 parsing, FHIR)
 
+### Marketing
+- [NotFair](https://github.com/nowork-studio/NotFair) — Open-source Claude Code skills for SEO ([seo/](https://github.com/nowork-studio/NotFair/tree/main/seo)), Google Ads ([google-ads/](https://github.com/nowork-studio/NotFair/tree/main/google-ads)), and Meta Ads ([meta-ads/](https://github.com/nowork-studio/NotFair/tree/main/meta-ads)); connects via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP
+
 ### Developer Tools
 - [Claude Memory Manager](https://github.com/NyxToolsDev/claude-memory-manager) — Cross-session memory with semantic search
 
