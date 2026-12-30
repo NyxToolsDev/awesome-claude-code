@@ -38,6 +38,7 @@ Contributions welcome — see [Contributing](#contributing).
 ## MCP Servers
 
 ### Productivity
+- [Altworthy MCP](https://altworthy.com/agents) — Find alternatives to Big Tech apps in Claude and check who owns each one
 - [Calendly MCP Server](https://github.com/NyxToolsDev/calendly-mcp-server) — Manage Calendly from Claude (scheduling, availability, follow-ups)
 
 ### Finance
